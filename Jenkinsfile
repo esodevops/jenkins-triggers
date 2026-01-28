@@ -1,8 +1,11 @@
+
 pipeline {
-	agent any
-	stages {
-		stage('Build') {
-			sh 'echo "Build completed."'
-		}
-	}
+    agent any
+    stages {
+        stage('Build') {
+            steps {
+                sh 'echo "Build completed."'
+            }
+        }
+    }
 }
